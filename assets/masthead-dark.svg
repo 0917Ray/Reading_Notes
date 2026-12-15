@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" role="img" aria-label="Ray Reading Notes">
+  <rect width="920" height="212" fill="#0C1415"/>
+  <rect x="0" y="0" width="920" height="3" fill="#35B8BC"/>
+  <line x1="0" y1="45" x2="920" y2="45" stroke="#1E3133" stroke-width="1"/>
+
+  <text x="28" y="28" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="-0.4">
+    <tspan fill="#35B8BC">R\</tspan>
+    <tspan dx="6" fill="#F0F7F7" font-weight="600">Reading Notes</tspan>
+  </text>
+
+  <text x="892" y="27.5" text-anchor="end" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#829D9F">
+    <tspan fill="#CC95A1" font-size="9.5" dy="-0.5">●</tspan>
+    <tspan dx="5" dy="0.5">12 Note Series  ·  Courses · Textbooks · Cheat Sheets  ·  LaTeX &amp; Code</tspan>
+  </text>
+
+  <text x="28" y="100" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.9" fill="#F0F7F7">Ray Reading Notes</text>
+  <text x="28" y="133" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BDD0D1">Systematic LaTeX lecture notes, textbook derivations, LLM tutorials from scratch, and formula cheat sheets.</text>
+
+  <line x1="0" y1="164" x2="920" y2="164" stroke="#1E3133" stroke-width="1"/>
+  <text x="28" y="191" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.1" fill="#68D3D6">TAXONOMY</text>
+  <text x="114" y="191" font-family="Sora, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#829D9F">Machine Learning   ·   LLMs &amp; NLP   ·   Optimization   ·   Statistics &amp; Math   ·   Reinforcement Learning   ·   Computer Vision</text>
+
+  <rect x="0" y="209" width="920" height="3" fill="#35B8BC"/>
+</svg>

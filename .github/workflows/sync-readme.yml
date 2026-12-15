@@ -1,0 +1,34 @@
+name: Sync Reading Notes README & SVG Assets
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "data/**"
+      - "scripts/build.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build README, TOPICS, and SVG assets
+        run: python3 scripts/build.py
+
+      - name: Auto-commit regenerated README / TOPICS / assets if needed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain README.md TOPICS.md assets/)" ]; then
+            git add README.md TOPICS.md assets/
+            git commit -m "chore: sync generated README, TOPICS, and SVG assets [skip ci]"
+            git push
+          fi

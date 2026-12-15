@@ -1,0 +1,60 @@
+{
+  "topics": [
+    {
+      "id": "Machine Learning",
+      "en": "Machine Learning",
+      "desc": "Supervised & unsupervised learning foundations, probabilistic graphical models, kernel methods, EM, and formula cheat sheets."
+    },
+    {
+      "id": "LLMs & NLP",
+      "en": "LLMs & NLP",
+      "desc": "Transformer language modeling from scratch, BPE tokenization, GPT-2 reproduction, LLaMA fine-tuning, and Seq2Seq architectures."
+    },
+    {
+      "id": "Optimization",
+      "en": "Optimization",
+      "desc": "Smooth & convex optimization, line-search descent, KKT duality, proximal operators, and data-analysis algorithms."
+    },
+    {
+      "id": "Statistics & Math",
+      "en": "Statistics & Math",
+      "desc": "Probability axioms, random variables, concentration inequalities, statistical inference, and multivariable calculus."
+    },
+    {
+      "id": "Reinforcement Learning",
+      "en": "Reinforcement Learning",
+      "desc": "Bellman optimality, value & policy iteration, Monte Carlo, temporal-difference learning, policy gradients, and Actor-Critic."
+    },
+    {
+      "id": "Computer Vision",
+      "en": "Computer Vision",
+      "desc": "Spatial & frequency image filtering, local feature descriptors, multi-view projective geometry, and visual recognition."
+    }
+  ],
+  "formats": [
+    {
+      "id": "Course",
+      "heading": "Courses",
+      "unit_singular": "course",
+      "unit_plural": "courses"
+    },
+    {
+      "id": "Textbook",
+      "heading": "Textbooks",
+      "unit_singular": "textbook",
+      "unit_plural": "textbooks"
+    },
+    {
+      "id": "Tutorial",
+      "heading": "Tutorials & Classic Papers",
+      "unit_singular": "series",
+      "unit_plural": "series"
+    },
+    {
+      "id": "Cheat Sheet",
+      "heading": "Cheat Sheets & Cookbooks",
+      "unit_singular": "sheet",
+      "unit_plural": "sheets"
+    }
+  ]
+}
